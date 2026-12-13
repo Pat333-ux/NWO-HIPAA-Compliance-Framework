@@ -1,0 +1,499 @@
+
+# Internal Audit Policy
+
+**Document ID:** NWO-HIPAA-GOV-016  
+**Policy Version:** 1.0  
+**Policy Owner:** Compliance Officer  
+**Approval Authority:** Authorized Executive Governance  
+**Review Frequency:** At least annually and following material regulatory, organizational, or system changes  
+**Classification:** Internal — Compliance Governance
+
+---
+
+## 1. Purpose
+
+This policy establishes a consistent, documented internal audit process for evaluating the effectiveness of the organization's HIPAA privacy, security, and breach notification safeguards.
+
+The audit program is intended to:
+
+- Evaluate whether approved policies and procedures are implemented.
+- Identify gaps in HIPAA-related controls.
+- Assess whether electronic protected health information (ePHI) is appropriately protected.
+- Verify that workforce members follow approved procedures.
+- Evaluate technical and administrative safeguards.
+- Identify security weaknesses and compliance risks.
+- Track corrective actions through verified completion.
+- Provide leadership with reliable compliance information.
+
+Internal audits are an accountability mechanism. They do not replace independent assessments, regulatory investigations, or legal review.
+
+## 2. Scope
+
+This policy applies to:
+
+- Systems that create, receive, maintain, or transmit PHI or ePHI.
+- Workforce members with relevant privacy or security responsibilities.
+- BEAST System 3.0 components that process or control access to regulated information.
+- Applications, APIs, databases, infrastructure, and integrations within the defined compliance boundary.
+- Business associates and subcontractors to the extent required by applicable agreements and legal obligations.
+- Policies, procedures, training records, risk assessments, and compliance evidence.
+
+Systems that do not handle PHI must still be evaluated when they can affect the confidentiality, integrity, or availability of systems that do.
+
+## 3. Regulatory Foundation
+
+Audits shall evaluate applicable requirements under:
+
+- HIPAA Administrative Simplification regulations, 45 CFR Parts 160 and 164.
+- HIPAA Privacy Rule, 45 CFR Part 164, Subpart E.
+- HIPAA Security Rule, 45 CFR Part 164, Subpart C.
+- HIPAA Breach Notification Rule, 45 CFR Part 164, Subpart D.
+- HIPAA transaction and code set requirements under 45 CFR Part 162, when applicable.
+- HITECH Act requirements, as applicable.
+- Applicable state privacy, security, breach notification, and records requirements.
+
+The audit program must distinguish between required implementation specifications and addressable implementation specifications under the Security Rule.
+
+Addressable specifications must be evaluated and documented according to the applicable regulatory standard. They must not automatically be treated as optional.
+
+## 4. Audit Independence
+
+### 4.1 Independence Requirements
+
+Auditors must be sufficiently independent of the activities being audited to provide objective findings.
+
+Where practical:
+
+- Developers shall not independently approve audits of their own work.
+- System administrators shall not be the sole auditors of their own access-control activities.
+- Control owners shall provide evidence but shall not determine their own final audit conclusions.
+- Material findings shall receive review by an authorized compliance or executive authority.
+
+### 4.2 Small-Team Exception
+
+When organizational size prevents complete separation of duties, compensating review procedures must be documented.
+
+These may include:
+
+- Independent executive review.
+- External assessment.
+- Secondary approval.
+- Evidence sampling by another authorized individual.
+
+## 5. Audit Authority
+
+Authorized auditors may request access to relevant:
+
+- Policies and procedures.
+- System architecture documentation.
+- Access-control configurations.
+- Audit logs and security event records.
+- Risk assessments.
+- Incident records.
+- Training documentation.
+- Vendor and business associate compliance evidence.
+- Change-management records.
+- Backup and recovery test results.
+- Approved system inventories.
+
+Access must be limited to what is necessary for the audit.
+
+Auditors must not access PHI merely because it is technically available. Where possible, use synthetic, de-identified, or minimum-necessary evidence.
+
+## 6. Audit Planning
+
+Each audit must have a documented audit plan.
+
+The plan shall identify:
+
+1. Audit title and unique identifier.
+2. Audit objective.
+3. Systems and organizational areas in scope.
+4. Applicable regulatory and policy requirements.
+5. Audit period.
+6. Auditor and reviewer assignments.
+7. Evidence requirements.
+8. Sampling methodology.
+9. Testing procedures.
+10. Expected completion date.
+11. Reporting recipients.
+
+Audit scope must be based on documented system boundaries and the organization's actual HIPAA role.
+
+## 7. Risk-Based Audit Schedule
+
+The Compliance Officer shall maintain an annual audit schedule.
+
+Audit frequency should consider:
+
+- Risk assessment results.
+- Sensitivity and volume of PHI.
+- System criticality.
+- Significant architecture changes.
+- Security incidents.
+- Previous audit findings.
+- Vendor and business associate risk.
+- Regulatory changes.
+- Changes in workforce responsibilities.
+
+High-risk systems and controls may require more frequent testing.
+
+The annual schedule does not prevent additional audits when risks or incidents justify them.
+
+## 8. Required Audit Domains
+
+### 8.1 Privacy Controls
+
+Evaluate:
+
+- Permitted uses and disclosures of PHI.
+- Minimum necessary procedures where applicable.
+- Individual rights procedures.
+- Authorization management.
+- Disclosure tracking.
+- Workforce privacy training.
+- Privacy complaint handling.
+- Business associate arrangements.
+
+### 8.2 Security Controls
+
+Evaluate applicable administrative, physical, and technical safeguards, including:
+
+- Security risk analysis.
+- Risk management.
+- Workforce security.
+- Information access management.
+- Security awareness and training.
+- Security incident procedures.
+- Contingency planning.
+- Facility access controls.
+- Workstation security.
+- Device and media controls.
+- Access control.
+- Audit controls.
+- Integrity protections.
+- Person or entity authentication.
+- Transmission security.
+
+### 8.3 Breach Notification
+
+Evaluate whether procedures address:
+
+- Incident identification.
+- Initial incident documentation.
+- Breach risk assessment.
+- Business associate reporting.
+- Individual notification.
+- HHS notification.
+- Media notification when applicable.
+- Notification deadlines.
+- Documentation and evidence preservation.
+
+Auditors must verify that the organization applies the applicable regulatory thresholds and deadlines rather than relying on a single timeline for every incident.
+
+### 8.4 Identity and Access Management
+
+Evaluate:
+
+- Unique user identification.
+- Role-based access.
+- Authentication requirements.
+- Privileged account controls.
+- Access approval.
+- Periodic access review.
+- Termination and transfer procedures.
+- Emergency access procedures.
+- Multi-factor authentication where required by policy or risk treatment.
+
+### 8.5 Encryption and Key Management
+
+Evaluate:
+
+- Encryption policies.
+- Encryption implementation.
+- Key generation and storage.
+- Key rotation.
+- Key access restrictions.
+- Backup protection.
+- Transmission safeguards.
+- Documented decisions concerning addressable encryption specifications.
+
+### 8.6 Logging and Monitoring
+
+Evaluate:
+
+- Audit event coverage.
+- Log integrity protections.
+- Access to audit records.
+- Monitoring procedures.
+- Alert handling.
+- Time synchronization.
+- Retention rules.
+- Investigation records.
+
+The audit must distinguish HIPAA-required documentation retention from technical log retention established through risk analysis, organizational policy, contracts, and other applicable requirements.
+
+### 8.7 Vendor and Business Associate Oversight
+
+Evaluate applicable procedures for:
+
+- Vendor risk assessments.
+- Business associate identification.
+- Business associate agreements.
+- Subcontractor obligations.
+- Access restrictions.
+- Security incident reporting.
+- Periodic vendor reviews.
+- Contract termination and data disposition.
+
+## 9. BEAST System 3.0 Audit Integration
+
+BEAST System 3.0 may support audit operations through:
+
+- Compliance control registries.
+- Audit scheduling.
+- Evidence references.
+- Risk-linked audit plans.
+- Finding classification.
+- Corrective action tracking.
+- Approval workflows.
+- Immutable or tamper-evident audit metadata.
+- Version-controlled policy references.
+
+BEAST must not be treated as proof of compliance merely because an audit record exists.
+
+Each audit record should identify:
+
+- Audit ID.
+- Audit scope.
+- Applicable control identifiers.
+- Auditor identity.
+- Review authority.
+- Evidence references.
+- Test results.
+- Findings.
+- Corrective action references.
+- Approval status.
+- Timestamps.
+- Record integrity metadata.
+
+### 9.1 LUCR Separation
+
+LUCR token ownership, balances, transfers, staking, or governance participation must not determine access to PHI or influence audit conclusions.
+
+PHI must not be written to a public blockchain.
+
+Public blockchain records must not contain identifying health information or sensitive metadata that could expose individuals.
+
+Audit evidence containing PHI must remain within approved protected systems.
+
+## 10. Audit Evidence Management
+
+Evidence must be:
+
+- Relevant to the control being tested.
+- Traceable to its source.
+- Protected against unauthorized modification.
+- Stored in an approved location.
+- Accessible only to authorized personnel.
+- Associated with the applicable audit identifier.
+- Retained according to approved retention requirements.
+
+Evidence may include:
+
+- Configuration exports.
+- Policy versions.
+- Access review records.
+- Training completion records.
+- Test results.
+- System-generated logs.
+- Approval records.
+- Incident documentation.
+- Vendor assessment records.
+
+Screenshots and exported records must be reviewed for unnecessary PHI before storage or distribution.
+
+## 11. Audit Testing Methodology
+
+Auditors may use:
+
+- Document inspection.
+- Configuration review.
+- Interviews.
+- Access-control testing.
+- Sample-based testing.
+- Log review.
+- Workflow walkthroughs.
+- Technical validation.
+- Recovery and contingency test review.
+
+Testing must be authorized and performed in a manner that does not unnecessarily disrupt production services or expose PHI.
+
+Each test must record:
+
+1. Control identifier.
+2. Test objective.
+3. Test procedure.
+4. Sample selection.
+5. Evidence reviewed.
+6. Expected result.
+7. Actual result.
+8. Pass, fail, or inconclusive determination.
+9. Auditor notes.
+
+## 12. Findings Classification
+
+Audit findings shall be classified using documented criteria.
+
+| Classification | Description |
+|---|---|
+| Critical | A severe control failure presenting an immediate or substantial risk to PHI or essential operations. |
+| High | A significant weakness requiring expedited corrective action. |
+| Moderate | A control deficiency that creates a meaningful but manageable risk. |
+| Low | A limited weakness or documentation deficiency requiring correction. |
+| Observation | An improvement opportunity that is not currently classified as a control failure. |
+
+Classification must consider likelihood, impact, exposure, and the affected regulatory or policy requirement.
+
+A finding's classification does not replace a separate breach determination or legally required incident assessment.
+
+## 13. Corrective Action Plans
+
+Every confirmed finding must have a documented disposition.
+
+A corrective action plan shall include:
+
+- Finding ID.
+- Root cause.
+- Risk assessment.
+- Required remediation.
+- Assigned owner.
+- Target completion date.
+- Interim safeguards, if necessary.
+- Required approvals.
+- Verification method.
+- Closure evidence.
+
+Overdue high-risk findings must be escalated to the appropriate executive authority.
+
+Risk acceptance must be documented, authorized, time-limited where appropriate, and consistent with applicable legal requirements. An organization cannot waive a legal obligation simply by accepting a risk.
+
+## 14. Remediation Verification
+
+A finding may be closed only after sufficient evidence demonstrates that the corrective action was completed and is effective.
+
+Verification may include:
+
+- Repeating the original test.
+- Reviewing updated configurations.
+- Inspecting revised policies.
+- Confirming access changes.
+- Reviewing monitoring results.
+- Testing a revised workflow.
+
+The individual verifying remediation should be independent of the person responsible for implementing it whenever practical.
+
+## 15. Reporting and Escalation
+
+Audit reports shall be provided to authorized management and governance personnel.
+
+Reports should include:
+
+- Audit scope and objective.
+- Applicable requirements.
+- Testing methodology.
+- Summary of results.
+- Findings and classifications.
+- Evidence limitations.
+- Corrective action requirements.
+- Responsible owners.
+- Target dates.
+- Outstanding risks.
+
+Critical findings and suspected security incidents must be escalated promptly under the applicable incident response procedures.
+
+Audit reporting must not delay required breach assessment or notification.
+
+## 16. Confidentiality and PHI Protection
+
+All audit participants must protect confidential information and PHI.
+
+Auditors must:
+
+- Use approved accounts and devices.
+- Follow minimum-necessary access practices.
+- Avoid copying PHI into personal storage.
+- Avoid transmitting PHI through unapproved communication channels.
+- Protect exported evidence.
+- Report suspected exposure immediately.
+- Dispose of temporary audit materials securely.
+
+Audit reports distributed beyond authorized personnel should exclude unnecessary PHI and sensitive security details.
+
+## 17. Documentation and Retention
+
+The organization shall maintain audit documentation according to an approved retention schedule.
+
+HIPAA-required documentation under 45 CFR 164.316(b)(2)(i) generally must be retained for six years from creation or the date it was last in effect, whichever is later.
+
+Other records may have different requirements under applicable laws, contracts, litigation holds, or organizational policies.
+
+The retention schedule must identify the applicable record category and governing requirement.
+
+## 18. Auditor Qualifications and Training
+
+Auditors must have appropriate knowledge of the systems and controls they assess.
+
+Training may include:
+
+- HIPAA privacy and security requirements.
+- PHI handling.
+- Audit methodology.
+- Evidence management.
+- Access-control principles.
+- Security incident procedures.
+- Organizational policies.
+- Confidentiality obligations.
+
+Specialized technical assessments may require qualified personnel or external assessors.
+
+## 19. Policy Exceptions
+
+Exceptions must be documented and approved by authorized governance personnel.
+
+Each exception must include:
+
+- Business justification.
+- Affected control.
+- Risk assessment.
+- Compensating safeguards.
+- Approval authority.
+- Expiration or review date.
+- Remediation plan, when applicable.
+
+No exception may authorize conduct prohibited by applicable law.
+
+## 20. Policy Review and Approval
+
+This policy shall be reviewed:
+
+- At least annually.
+- Following material changes to HIPAA requirements.
+- Following significant security incidents.
+- Following material changes to BEAST System 3.0.
+- Following significant changes to systems processing PHI.
+- When an audit identifies a policy deficiency.
+
+All approved changes must be version-controlled.
+
+## 21. Compliance Statement
+
+The organization shall maintain an internal audit program appropriate to its legal role, operations, and risk environment.
+
+Audit results must be used to improve safeguards, document accountability, and support evidence-based compliance decisions.
+
+This policy does not establish HIPAA certification or guarantee compliance. Compliance determinations must be based on applicable law, actual organizational practices, implemented controls, and documented evidence.
+
+---
+
+**End of Policy**
